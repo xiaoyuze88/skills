@@ -8,7 +8,7 @@
     {
       "name": "my-skills",
       "source": "./plugins/workflow-skills",
-      "description": "are-you-sure / handoff-supervise / session-close-check / second-opinion / explain-to-me"
+      "description": "are-you-sure / handoff-supervise / session-close-check / second-opinion"
     }
   ]
 }
